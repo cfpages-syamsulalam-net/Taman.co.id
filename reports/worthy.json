@@ -1,0 +1,7214 @@
+{
+  "site": "https://taman.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/arsitek/",
+      "score": 94
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/39/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/40/",
+      "score": 85
+    },
+    {
+      "url": "/category/carport-lantai/",
+      "score": 85
+    },
+    {
+      "url": "/category/carport-lantai/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/carport-lantai/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/dekorasi-tebing/",
+      "score": 85
+    },
+    {
+      "url": "/category/dekorasi-tebing/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/dekorasi-tebing/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/desain-taman/",
+      "score": 85
+    },
+    {
+      "url": "/category/desain-taman/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/desain-taman/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/kolam-ikan/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/ornamen-dinding/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/perawatan-taman/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/tukang-taman/",
+      "score": 85
+    },
+    {
+      "url": "/category/tukang-taman/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/tukang-taman/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-aceh-besar",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-aceh-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-aceh-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-aceh-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-alor",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-asmat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-banda-aceh",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bandar-lampung",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bandung-barat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-banggai-kepulauan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-banggai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bangka-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bangka-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bangka",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bangli",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bantul",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-banyuasin",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-banyumas",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-barito-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-batam",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-batang-hari",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-belitung",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-belu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bener-meriah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bengkayang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bengkulu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-berau",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-binjai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bireuen",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bitung",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-blora",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bogor",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bojonegoro",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bolaang-mongondow-utara",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-bolaang-mongondow",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bombana",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bone",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bontang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bukittinggi",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-bulukumba",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-buru",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-buton-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-cianjur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-cilacap",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-denpasar",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-dharmasraya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-dogiyai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-dompu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-donggala",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-ende",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-flores-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-gianyar",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-gorontalo-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-gowa",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-gunung-mas",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-hulu-sungai-selatan",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-indragiri-hilir",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-indragiri-hulu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jakarta-pusat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jakarta-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jakarta-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jambi",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jayapura",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jember",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jepara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-jogja",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kampar",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kapuas",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-karanganyar",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-karimun",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kayong-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kendari",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kepahiang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kepulauan-seribu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-kepulauan-sula-utara",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-kepulauan-talaud",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kerinci",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-ketapang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-klaten",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-konawe-kepulauan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-konawe-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-konawe-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-konawe",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kotabaru",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kotawaringin-timur",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-kubu-raya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kudus",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kuningan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kutai-kartanegara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-kutai-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-labuhanbatu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-labuhanbatu-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lampung-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lampung-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lampung-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lebak",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lebong",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lembata",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lingga",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lombok-timur",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-lombok-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-magetan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-malinau",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-mamberamo-raya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-mamberamo-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-mamuju",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-manado",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-mandailing-natal",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-manggarai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-melawi",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-mempawah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-merangin",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-minahasa-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-minahasa",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-muara-enim",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-muaro-jambi",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-muko-muko",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-muna",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-murung-raya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-musi-banyuasin",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-musi-rawas",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-nagekeo",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-ngada",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-nganjuk",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-nias-barat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-nias-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-nunukan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-ogan-ilir",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-padang-panjang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-padang-sidempuan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pagar-alam",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pakpak-bharat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-palopo",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-palu",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pamekasan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pandeglang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pangkal-pinang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-parigi-moutong",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-paser",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-payakumbuh",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-pekanbaru",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pelalawan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pemalang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-penajam-paser-utara",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-pesisir-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-pohuwato",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-poso",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-puncak-jaya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-purwakarta",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-samarinda",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sarolangun",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sawah-lunto",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-seluma",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-seram-bagian-timur",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-serdang-bedagai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sidenreng-rappang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sijunjung",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-simeulue",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-singkawang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sinjai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sintang",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-solok-selatan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-soppeng",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sorong-barat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sukamara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sukoharjo",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumba-barat-daya",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumba-barat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumba-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumbawa-barat",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumbawa",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sumenep",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-sungaipenuh",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-supiori",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tabalong",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tana-toraja",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tanah-laut",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tanjung-balai",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tanjung-jabung-timur",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-tapanuli-tengah",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tarakan",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tebing-tinggi",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tegal",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-temanggung",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/dekorasi-tebing-tolikara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tomohon",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-toraja-utara",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-tuban",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-wajo",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-waropen",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-wonogiri",
+      "score": 85
+    },
+    {
+      "url": "/dekorasi-tebing-yahukimo",
+      "score": 85
+    },
+    {
+      "url": "/desain/bali/",
+      "score": 94
+    },
+    {
+      "url": "/desain/eropa/",
+      "score": 94
+    },
+    {
+      "url": "/desain/",
+      "score": 94
+    },
+    {
+      "url": "/desain/jepang/",
+      "score": 94
+    },
+    {
+      "url": "/desain/kering/",
+      "score": 94
+    },
+    {
+      "url": "/desain/landscape/",
+      "score": 94
+    },
+    {
+      "url": "/desain/mediterania/",
+      "score": 94
+    },
+    {
+      "url": "/desain/minimalis/",
+      "score": 94
+    },
+    {
+      "url": "/desain/vertikal/",
+      "score": 94
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-besar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-jaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-selatan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-singkil",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-tamiang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-tengah",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-aceh-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-agam",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-alor",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ambon",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-asahan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-asmat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-badung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-balangan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-balikpapan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banda-aceh",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bandar-lampung",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bandung-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bandung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banggai-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-banggai-laut",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banggai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bangka-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bangka-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bangka",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bangkalan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bangli",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banjar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banjarbaru",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banjarmasin",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bantaeng",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bantul",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banyuasin",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-banyumas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-barito-kuala",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-barito-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-barito-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-barru",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-batam",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-batang-hari",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-batang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-batu-bara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bau-bau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bekasi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-belitung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-belitung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-belu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bener-meriah",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bengkalis",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bengkayang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bengkulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bengkulu-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bengkulu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-berau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-biak-numfor",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bima",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-binjai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bintan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bireuen",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bitung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-blitar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-blora",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-boalemo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bojonegoro",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bolaang-mongondow-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bolaang-mongondow-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-bombana",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bondowoso",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bone-bolango",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bone",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bontang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-boven-digoel",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-boyolali",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-brebes",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bukittinggi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buleleng",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bulukumba",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bulungan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-bungo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buol",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buru-selatan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buru",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buton-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-buton-tengah",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-buton-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ciamis",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-cianjur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-cilacap",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-cimahi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-cirebon",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-dairi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-deiyai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-demak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-denpasar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-depok",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-dogiyai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-donggala",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-dumai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-empat-lawang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ende",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-enrekang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-fakfak-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-flores-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gianyar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gorontalo-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-gorontalo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gowa",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gresik",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-grobogan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gunung-kidul",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gunung-mas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-gunungsitoli",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-halmahera-barat-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-halmahera-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-halmahera-timur-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-hulu-sungai-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-hulu-sungai-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-humbang-hasundutan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-indragiri-hilir",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-indragiri-hulu",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-indramayu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-intan-jaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jakarta-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-jakarta-pusat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-jakarta-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-jakarta-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-jambi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jayapura",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jayawijaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jember",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jeneponto",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jepara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jogja",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-jombang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kaimana-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kampar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kapuas-hulu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kapuas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-karanganyar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-karangasem",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-karawang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-karimun",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-karo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-katingan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kaur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kayong-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kebumen",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kediri",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kendal",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kendari",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kepahiang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-anambas",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-aru",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-meranti",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-sangihe",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-selayar",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-seribu",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-sula-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-talaud",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kepulauan-yapen",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kerinci",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ketapang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-klaten",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-klungkung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kolaka-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kolaka-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kolaka",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-konawe-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-konawe-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-konawe-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-konawe",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kotabaru",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kotamobagu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kotawaringin-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kotawaringin-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kuantan-singingi",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kubu-raya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kulon-progo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kupang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kutai-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-kutai-kartanegara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-kutai-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-labuhanbatu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-labuhanbatu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-labuhanbatu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lahat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lamandau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lamongan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lampung-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lampung-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lampung-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lampung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lampung-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-landak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-langkat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-langsa",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lanny-jaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lebak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lebong",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lembata",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lima-puluh-kota",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lingga",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lombok-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lombok-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lombok-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lombok-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-lubuk-linggau",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-lumajang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-luwu-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-luwu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-madiun",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-magelang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-magetan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mahakam-ulu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-majene",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-makassar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-malang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-malinau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-maluku-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-maluku-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-mamasa",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mamberamo-raya",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-mamberamo-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-mamuju-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-mamuju",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-manado",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mandailing-natal",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-manggarai-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-manggarai-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-manokwari-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-manokwari-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-mappi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mataram",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-maybrat-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-medan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-melawi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mempawah",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-merangin",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-merauke",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mesuji",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-metro",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-mimika",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-minahasa-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-minahasa-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-minahasa",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-morowali-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-morowali",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-muara-enim",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-muaro-jambi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-muna-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-muna",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-murung-raya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-musi-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-musi-rawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-musi-rawas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nagan-raya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nagekeo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-natuna",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nduga",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ngada",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nganjuk",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nias-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nias-selatan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nias-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-nias",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ogan-ilir",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-ogan-komering-ulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-ogan-komering-ulu-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-ogan-komering-ulu",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pacitan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-padang-lawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-padang-lawas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-padang-panjang",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-padang-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-padang-sidempuan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-padang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pagar-alam",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pakpak-bharat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-palangka-raya",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-palembang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-palopo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pamekasan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pangandaran",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pangkajene-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pangkal-pinang",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-paniai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-parepare",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pariaman",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-parigi-moutong",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pasaman-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pasaman",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pasangkayu-mamuju-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-paser",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pasuruan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-payakumbuh",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pekalongan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pekanbaru",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pelalawan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pemalang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-penajam-paser-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-penukal-abab-lematang-ilir",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pesawaran",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pesisir-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pesisir-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pidie-jaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pidie",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pinrang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pohuwato",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-polewali-mandar",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pontianak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-poso",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-prabumulih",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-probolinggo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pulang-pisau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-pulau-morotai-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-pulau-taliabu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-puncak-jaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-puncak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-purbalingga",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-purwakarta",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-purworejo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-raja-ampat-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-rejang-lebong",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-rembang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-rokan-hilir",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-rokan-hulu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-rote-ndao",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sabang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sabu-raijua",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-salatiga",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-samarinda",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sambas",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sampang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sarmi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sarolangun",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sawah-lunto",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sekadau",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-seluma",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-semarang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-seram-bagian-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-seram-bagian-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-serang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-serdang-bedagai",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-seruyan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-siak",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sibolga",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sidenreng-rappang",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-sigi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sijunjung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-simalungun",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-simeulue",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-singkawang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sinjai",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-situbondo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sleman",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-solok-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-solok",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-soppeng",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sorong-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sorong-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-sragen",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-subang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-subulussalam",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sukabumi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sukamara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sukoharjo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumba-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-sumba-barat",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumba-tengah",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumba-timur",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumbawa-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-sumbawa",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumedang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sumenep",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-sungaipenuh",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-supiori",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-surabaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-surakarta",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tabalong",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tabanan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-takalar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tambrauw-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tana-tidung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tana-toraja",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tanah-bumbu",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tanah-datar",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tanah-laut",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tangerang-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tangerang",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tanggamus",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tanjung-balai",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tanjung-jabung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tanjung-pinang",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tapanuli-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tapanuli-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tapanuli-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tapin",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tarakan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tasikmalaya",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tebing-tinggi",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tebo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tidore-kepulauan-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-timor-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-toba-samosir",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tojo-una-una",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-toli-toli",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tolikara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tomohon",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-toraja-utara",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-trenggalek",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tual",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tuban",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-tulang-bawang",
+      "score": 81
+    },
+    {
+      "url": "/jasa-desain-taman-tulungagung",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-wajo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-wakatobi",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-waropen",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-way-kanan",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-wonogiri",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-wonosobo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-yahukimo",
+      "score": 85
+    },
+    {
+      "url": "/jasa-desain-taman-yalimo",
+      "score": 85
+    },
+    {
+      "url": "/jenis/bonsai/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/bunga/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/daun/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/pohon/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/rumput/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/semak/",
+      "score": 87
+    },
+    {
+      "url": "/jual-tanaman-hias/",
+      "score": 94
+    },
+    {
+      "url": "/kantor/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 94
+    },
+    {
+      "url": "/kontraktor-taman-aceh-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-besar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-jaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-tamiang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-aceh-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-agam",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-ambon",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-asahan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-asmat",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-badung",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-balangan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banda-aceh",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bandar-lampung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bandung-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bandung",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-banggai-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banggai-laut",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banggai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bangka-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bangka-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bangka-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bangka",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bangkalan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bangli",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-banjar",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-banjarbaru",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banjarmasin",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bantaeng",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bantul",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banyumas",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-banyuwangi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-barito-kuala",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-barito-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-barito-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-batam",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-batang-hari",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-batang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-batu-bara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-batu",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bau-bau",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-belitung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-belu",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bener-meriah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bengkalis",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bengkayang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-berau",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-biak-numfor",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bima",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-binjai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bintan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bitung",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-blitar",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-blora",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bogor",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bojonegoro",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bolaang-mongondow-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bolaang-mongondow-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bondowoso",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bone-bolango",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bone",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-bontang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-boyolali",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-brebes",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-buleleng",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bulukumba",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bulungan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-bungo",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-buol",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-buru-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-buru",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-buton-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-buton-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-cianjur",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-cilegon",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-cimahi",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-cirebon",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-dairi",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-deiyai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-demak",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-depok",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-dogiyai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-dompu",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-donggala",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-dumai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-ende",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-enrekang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-fakfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-flores-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-garut",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-gianyar",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-gowa",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-gresik",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-grobogan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-gunung-kidul",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-gunungsitoli",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-halmahera-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-halmahera-timur-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-hulu-sungai-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-hulu-sungai-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-hulu-sungai-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-humbang-hasundutan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-indragiri-hilir",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-intan-jaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jakarta-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jakarta-pusat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jakarta-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jakarta-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jakarta-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jambi",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-jayawijaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jember",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-jembrana",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jeneponto",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-jogja",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-jombang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kaimana-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kampar",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kapuas-hulu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kapuas",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-karanganyar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-karangasem",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-karawang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-karimun",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-karo",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kaur",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kayong-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kebumen",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kediri",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-keerom",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kendal",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kendari",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kepahiang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-anambas",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-sangihe",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-selayar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-seribu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-sula-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-talaud",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kepulauan-yapen",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ketapang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-klaten",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-klungkung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kolaka",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-konawe-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-konawe-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-konawe-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-konawe",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kotamobagu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kotawaringin-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kuantan-singingi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kubu-raya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kudus",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kuningan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kupang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-kutai-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-kutai-kartanegara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-labuhanbatu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-labuhanbatu-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-labuhanbatu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lamandau",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lamongan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lampung-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lampung-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lampung-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lampung-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-langkat",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-langsa",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-lembata",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-lhokseumawe",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lingga",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-lombok-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lombok-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lombok-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lombok-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-lumajang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-luwu-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-luwu-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-luwu",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-magelang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-magetan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-majene",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-malaka",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-malang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-malinau",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-maluku-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mamberamo-raya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mamberamo-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mamuju-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mamuju",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-manggarai-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-manggarai-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-manggarai",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-manokwari-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mappi",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-maros",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-mataram",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-maybrat-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-medan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-mempawah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-merangin",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mesuji",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-metro",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-mimika",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-minahasa-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-minahasa-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-minahasa-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-minahasa",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-mojokerto",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-morowali-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-morowali",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-muara-enim",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-muaro-jambi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-muna-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-muna",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-musi-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-musi-rawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-musi-rawas",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-natuna",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-nduga",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-ngada",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-nganjuk",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-nias-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-nias-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-nias-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-nias",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-nunukan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-ogan-ilir",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ogan-komering-ulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ogan-komering-ulu-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ogan-komering-ulu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pacitan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-padang-lawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-padang-panjang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-padang-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-padang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pagar-alam",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-palangka-raya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-palembang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-palopo",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pamekasan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pandeglang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pangkajene-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pangkal-pinang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-parepare",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-parigi-moutong",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pasaman-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pasaman",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pasangkayu-mamuju-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-paser",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pasuruan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-payakumbuh",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pegunungan-bintang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pelalawan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pemalang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pematang-siantar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-penajam-paser-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pidie-jaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pidie",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pinrang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-pohuwato",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-polewali-mandar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ponorogo",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pontianak",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-poso",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-prabumulih",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pulang-pisau",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-pulau-morotai-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-puncak-jaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-purwakarta",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-rembang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-rokan-hilir",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-rokan-hulu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-rote-ndao",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sabang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sabu-raijua",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-salatiga",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-samarinda",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sambas",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sampang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sarmi",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sarolangun",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sawah-lunto",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sekadau",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-seluma",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-semarang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-seram-bagian-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-serang",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-seruyan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-siak",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sidenreng-rappang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sijunjung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sikka",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-singkawang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sinjai",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-situbondo",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sleman",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-solok-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-soppeng",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-subulussalam",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sukabumi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sukamara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sukoharjo",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sumba-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sumba-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sumbawa-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-sumbawa",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-sumenep",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-supiori",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-surakarta",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tabalong",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tabanan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-takalar",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-tambrauw-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tana-tidung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanah-bumbu",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanah-datar",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanah-laut",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tangerang-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tangerang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanggamus",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanjung-jabung-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanjung-jabung-timur",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tanjung-pinang",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tapanuli-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tapanuli-tengah",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tapin",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-tarakan",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-tasikmalaya",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tebing-tinggi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tebo",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-teluk-wondama-barat",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-temanggung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-ternate-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tidore-kepulauan-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-timor-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-toba-samosir",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-toli-toli",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tomohon",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-toraja-utara",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-trenggalek",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-tulungagung",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-wakatobi",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-waropen",
+      "score": 85
+    },
+    {
+      "url": "/kontraktor-taman-way-kanan",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-wonogiri",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-wonosobo",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-yahukimo",
+      "score": 81
+    },
+    {
+      "url": "/kontraktor-taman-yalimo",
+      "score": 85
+    },
+    {
+      "url": "/kota/",
+      "score": 94
+    },
+    {
+      "url": "/ornamen-dinding-aceh-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-aceh-besar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-aceh-jaya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-aceh-tamiang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-aceh-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-agam",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-asahan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-balangan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-balikpapan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bandung-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-banggai-kepulauan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-banggai",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bangka-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bangka",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bangli",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-banjarnegara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bantaeng",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bantul",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-barito-selatan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-batam",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-batang-hari",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-batu-bara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-batu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bau-bau",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bekasi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-belitung-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bengkalis",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bengkayang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bengkulu-selatan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bima",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-binjai",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bintan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bitung",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-blitar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-blora",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-boalemo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bolaang-mongondow-selatan",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-bolaang-mongondow-timur",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-bolaang-mongondow-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-bone",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bontang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-boven-digoel",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-boyolali",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-brebes",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bukittinggi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bulungan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-bungo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-buton-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-buton-utara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ciamis",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-cilacap",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-cilegon",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-deli-serdang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-demak",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-denpasar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-dogiyai",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-donggala",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ende",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-gresik",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-gunung-kidul",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-gunung-mas",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-gunungsitoli",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-halmahera-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-halmahera-timur-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-hulu-sungai-selatan",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-indragiri-hulu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-indramayu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-intan-jaya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jakarta-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jakarta-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jakarta-utara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jayapura",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jember",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jembrana",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jeneponto",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-jombang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kaimana-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kapuas",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-karawang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kaur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kayong-utara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-keerom",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kendal",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepahiang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-anambas",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-aru",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-meranti",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-seribu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-sula-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-kepulauan-talaud",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-klaten",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-klungkung",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kolaka-utara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-kotawaringin-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-kupang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lamandau",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lampung-selatan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lampung-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lampung-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lanny-jaya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lebong",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lembata",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lima-puluh-kota",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lombok-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-lombok-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-luwu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-magelang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-majalengka",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-malang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-malinau",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-maluku-barat-daya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mamasa",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mamberamo-raya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mamberamo-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mamuju-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mamuju",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-manado",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-mandailing-natal",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-manggarai-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-manggarai",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-manokwari-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-merangin",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-merauke",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-minahasa-tenggara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-muko-muko",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-muna-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-musi-rawas",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-nagan-raya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-nduga",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ngada",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-nganjuk",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ngawi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-nias-selatan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ogan-ilir",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-ogan-komering-ulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-ogan-komering-ulu-timur",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-ogan-komering-ulu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-padang-lawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-padang-panjang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-padang-pariaman",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-padang-sidempuan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-palangka-raya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-palopo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-palu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pandeglang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pangkal-pinang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-paniai",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-parepare",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pariaman",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pasaman-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pasangkayu-mamuju-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-pekalongan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pekanbaru",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pelalawan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pematang-siantar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-penukal-abab-lematang-ilir",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-pesawaran",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pesisir-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pohuwato",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-polewali-mandar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-poso",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-prabumulih",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pringsewu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pulang-pisau",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-pulau-morotai-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-pulau-taliabu-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-puncak",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-purbalingga",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-raja-ampat-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-rokan-hilir",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-rokan-hulu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-salatiga",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-samarinda",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-samosir",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-seluma",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-semarang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-seram-bagian-timur",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-seruyan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-siak",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sibolga",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sidenreng-rappang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sidoarjo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sijunjung",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sikka",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-simalungun",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-simeulue",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sintang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-situbondo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sleman",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-solok",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-soppeng",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sorong-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-subang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-subulussalam",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sukabumi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sukamara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sukoharjo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sumba-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sumba-timur",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sumbawa-barat",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sumedang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-sungaipenuh",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-supiori",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-surabaya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-surakarta",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tabanan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-takalar",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tana-tidung",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tana-toraja",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tanah-bumbu",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tangerang-selatan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tanjung-jabung-timur",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-tanjung-pinang",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tapanuli-tengah",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tarakan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tasikmalaya",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tebing-tinggi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tegal",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-teluk-wondama-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-tidore-kepulauan-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-timor-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-toli-toli",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tolikara",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tomohon",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tual",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tuban",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-tulang-bawang-barat",
+      "score": 81
+    },
+    {
+      "url": "/ornamen-dinding-wakatobi",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-way-kanan",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-wonogiri",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-wonosobo",
+      "score": 85
+    },
+    {
+      "url": "/ornamen-dinding-yahukimo",
+      "score": 85
+    },
+    {
+      "url": "/pabrik/",
+      "score": 94
+    },
+    {
+      "url": "/pembuatan/carport/",
+      "score": 94
+    },
+    {
+      "url": "/pembuatan/dekorasi-tebing/",
+      "score": 90
+    },
+    {
+      "url": "/pembuatan/gazebo/",
+      "score": 90
+    },
+    {
+      "url": "/pembuatan/",
+      "score": 94
+    },
+    {
+      "url": "/pembuatan/kolam/",
+      "score": 94
+    },
+    {
+      "url": "/pembuatan/ornamen-dinding/",
+      "score": 90
+    },
+    {
+      "url": "/perawatan-taman-aceh-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-besar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-jaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-singkil",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-tamiang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-aceh-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-agam",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-alor",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-ambon",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-asahan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-asmat",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-badung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-balikpapan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banda-aceh",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bandar-lampung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banggai-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banggai-laut",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banggai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bangka-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bangka-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bangka",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banjar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banjarmasin",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bantaeng",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-banyumas",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-barito-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-batam",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-batang-hari",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-batang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-batu-bara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-batu",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-bekasi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-belitung-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-belitung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bener-meriah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bengkalis",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bengkayang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bengkulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bengkulu-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bengkulu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-berau",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-bima",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-binjai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bireuen",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bitung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-blitar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-blora",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-boalemo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bogor",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-bolaang-mongondow-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bolaang-mongondow-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bombana",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bondowoso",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bone-bolango",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bone",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-bontang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-boven-digoel",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-brebes",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bukittinggi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bulungan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-bungo",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-buru-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-buru",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-buton-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-buton-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-buton",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-cimahi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-cirebon",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-dairi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-deli-serdang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-denpasar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-depok",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-dharmasraya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-dogiyai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-dompu",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-donggala",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-dumai",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-empat-lawang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ende",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-enrekang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-fakfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-flores-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-garut",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-gayo-lues",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gianyar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gorontalo-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gorontalo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gowa",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-gresik",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-grobogan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gunung-kidul",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-gunung-mas",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-halmahera-barat-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-halmahera-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-hulu-sungai-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-hulu-sungai-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-hulu-sungai-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-indragiri-hilir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-indragiri-hulu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-intan-jaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jakarta-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jakarta-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jakarta-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jambi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-jayapura",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jayawijaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jember",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jeneponto",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jepara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-jogja",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-jombang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kaimana-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-karanganyar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-karangasem",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-karawang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-karimun",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-karo",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-katingan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kaur",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-keerom",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-anambas",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-aru",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-mentawai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-sangihe",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-seribu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-talaud",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kepulauan-yapen",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kerinci",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ketapang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-klaten",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-klungkung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kolaka-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kolaka-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kolaka",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-konawe-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-konawe-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-konawe-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kotabaru",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kotamobagu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kotawaringin-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kotawaringin-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kuantan-singingi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kubu-raya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kulon-progo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kutai-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kutai-kartanegara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-kutai-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-labuhanbatu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-labuhanbatu-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-labuhanbatu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lahat",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-lamongan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lampung-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lampung-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lampung-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lampung-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-landak",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-langkat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-langsa",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lanny-jaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lebak",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-lebong",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lima-puluh-kota",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lombok-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lombok-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lombok-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lombok-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lubuk-linggau",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-lumajang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-luwu",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-madiun",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-magelang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-magetan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-majene",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-malang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-malinau",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-maluku-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-maluku-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mamasa",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mamberamo-raya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mamuju-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mandailing-natal",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-manggarai-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-manggarai-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-manggarai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-manokwari-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mappi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-mataram",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-medan",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-melawi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mempawah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-merangin",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-merauke",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-metro",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-mimika",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-minahasa-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-minahasa-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-minahasa-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-minahasa",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-mojokerto",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-morowali-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-morowali",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-muaro-jambi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-muko-muko",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-muna-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-muna",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-murung-raya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-musi-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-musi-rawas",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nabire",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nagan-raya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nagekeo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-natuna",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ngada",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-nganjuk",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ngawi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-nias-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nias-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nias-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-nias",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-nunukan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ogan-ilir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ogan-komering-ulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ogan-komering-ulu-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pacitan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-padang-panjang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-padang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pagar-alam",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-palangka-raya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-palembang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-palopo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pamekasan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pandeglang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-paniai",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-parepare",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pasaman-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pasaman",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pasangkayu-mamuju-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-paser",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-pasuruan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pati",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pegunungan-bintang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pekalongan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pekanbaru",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pemalang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pematang-siantar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-penukal-abab-lematang-ilir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pesawaran",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pesisir-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pidie-jaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pinrang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-polewali-mandar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ponorogo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pontianak",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-poso",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-pringsewu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-probolinggo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pulang-pisau",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-pulau-morotai-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-puncak-jaya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-puncak",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-purbalingga",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-purwakarta",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-purworejo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-raja-ampat-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-rejang-lebong",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-rokan-hilir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sabang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-salatiga",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sambas",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sanggau",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sarmi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-sawah-lunto",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sekadau",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-seluma",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-semarang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-seram-bagian-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-seruyan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-siak",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-sidoarjo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sigi",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-sijunjung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-simalungun",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-simeulue",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-singkawang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sleman",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-solok-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-solok",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-soppeng",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sorong-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sragen",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-subang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sukabumi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sukamara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sukoharjo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sumba-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sumba-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sumba-timur",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sumbawa",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sumenep",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-sungaipenuh",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-surakarta",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tabanan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-takalar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tana-tidung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tana-toraja",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tanah-bumbu",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tanah-datar",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tangerang-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tangerang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tanggamus",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tanjung-jabung-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tanjung-pinang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tapanuli-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tapanuli-tengah",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tapanuli-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tapin",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-tarakan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tebing-tinggi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tebo",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-teluk-wondama-barat",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-temanggung",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-ternate-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-timor-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-toba-samosir",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tojo-una-una",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-toli-toli",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tolikara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tomohon",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-toraja-utara",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-trenggalek",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-tual",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-tuban",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-tulang-bawang",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-wajo",
+      "score": 85
+    },
+    {
+      "url": "/perawatan-taman-wakatobi",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-waropen",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-way-kanan",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-wonosobo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan-taman-yalimo",
+      "score": 81
+    },
+    {
+      "url": "/perawatan/",
+      "score": 94
+    },
+    {
+      "url": "/perumahan/",
+      "score": 94
+    },
+    {
+      "url": "/pohon-cemara/",
+      "score": 94
+    },
+    {
+      "url": "/pohon-flamboyan/",
+      "score": 94
+    },
+    {
+      "url": "/pohon-ketapang-kencana/",
+      "score": 94
+    },
+    {
+      "url": "/pohon-tabebuya/",
+      "score": 94
+    },
+    {
+      "url": "/pohon-tanjung/",
+      "score": 94
+    },
+    {
+      "url": "/rumah/",
+      "score": 94
+    },
+    {
+      "url": "/rumput-gajah/",
+      "score": 94
+    },
+    {
+      "url": "/rumput-golf/",
+      "score": 94
+    },
+    {
+      "url": "/rumput-jepang-peking/",
+      "score": 94
+    },
+    {
+      "url": "/rumput-swis/",
+      "score": 94
+    },
+    {
+      "url": "/sekolah/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-hias/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-lidah-buaya/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-lidah-mertua/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-lili-paris/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-monstera/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-pohon/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-rumput/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-sirih-gading/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman-tanduk-rusa/",
+      "score": 94
+    },
+    {
+      "url": "/tanaman/bonsai-anting-putri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-asem-jawa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-bambu-kuning/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-beringin-dollar/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-beringin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-boni/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-bougenville/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-cemara-udang/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bonsai-dewandaru/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-juniper/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-kimeng/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-lohansung/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-mame/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-mini/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-pinus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-pohon-asem/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-sancang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-santing/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-seribu-bintang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-serut/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-sintetis/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-trembesi/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bonsai-ulmus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-akasia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-anggrek/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-asoka/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-bougenville/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-camelia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-cempaka-ungu/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-chamomile-2/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-chamomile/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-daffodil/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-daisy/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bunga-dandelion/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-edelweis/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-ekor/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-eucalyptus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-fuchsia-2/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-fuchsia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-gaillardia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-kamboja/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-kenanga/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bunga-krisan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lavender/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lily-of-the-valley/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lily/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-lotus/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bunga-matahari/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-melati/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/bunga-peony/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-rafflesia-arnoldi/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-rawelia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-raya/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-rosemary/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-saffron/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-vinca/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-violces/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-violet/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-virginia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-wijaya-kusuma-keraton/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/bunga-zinnia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-binahong/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-cincau-hijau/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-cincau/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-gamal/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-salam/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-stevia/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/daun-vanili/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-almond/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-alpukat/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-andaliman/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-angsana/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-apel/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-aren/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-asam-jawa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bambu-kuning/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bambu/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-baobab/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-beringin/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-blimbing-wuluh/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-bodhi/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-bungur/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cemara-2/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cemara-lilin/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cemara/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cendana/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-cengkeh/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-ceremai/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-ceri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-darah-naga/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-delima/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-dewandaru/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-dolar/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-duku/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-eboni/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-flamboyan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-ginkgo-biloba/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-glodokan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kaktus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kamboja/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-karet/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/pohon-kauri/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kelor/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-kersen/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-klengkeng/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-leci/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-mahoni/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-mangga/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-moringa/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-murbei/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-nangka/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-palm/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pinus/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pisang/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-pule/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-rambutan/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-red-maple/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sakura/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sawo/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sikas/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sirsak/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-sukun/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-tanjung/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-tomat/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-willow/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/pohon-wisteria/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-gajah-varigata/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-gajah/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-jepang-2/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-lidah-buaya/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-lidah-mertua/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/rumput-swiss/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/semak-blueberry/",
+      "score": 87
+    },
+    {
+      "url": "/tanaman/semak-cabai/",
+      "score": 91
+    },
+    {
+      "url": "/tanaman/semak-ceplukan/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/untuk/eksterior/",
+      "score": 90
+    },
+    {
+      "url": "/untuk/",
+      "score": 90
+    },
+    {
+      "url": "/untuk/interior/",
+      "score": 94
+    },
+    {
+      "url": "/untuk/rooftop/",
+      "score": 90
+    },
+    {
+      "url": "/wisata/",
+      "score": 94
+    }
+  ]
+}
